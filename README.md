@@ -1,5 +1,7 @@
 # whats-allowed-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stcmain-whats-allowed-mcp-341531c7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stcmain-whats-allowed-mcp-341531c7)
+
 [![npm](https://img.shields.io/npm/v/whats-allowed-mcp)](https://www.npmjs.com/package/whats-allowed-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![stcmain/whats-allowed-mcp MCP server](https://glama.ai/mcp/servers/stcmain/whats-allowed-mcp/badges/score.svg)](https://glama.ai/mcp/servers/stcmain/whats-allowed-mcp)
